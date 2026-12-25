@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Vaibhav Sakkarwal</h1>
-<h3 align="center">CS Student @ MAIT, New Delhi | DSA Enthusiast</h3>
+<h3 align="center">CSE Student @ MAIT, New Delhi | DSA Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?lines=B.Tech+Computer+Science+Student;Data+Structures+%26+Algorithms+Enthusiast;Full+Stack+Web+Developer;Passionate+Problem+Solver&font=Fira+Code&center=true&color=00F7FF&width=600&height=50"/>
